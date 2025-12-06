@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  color: #1f1f1f;
+}
+
+.layout {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+  display: grid;
+  gap: 24px;
+}
+
+h1 {
+  font-size: 26px;
+  margin: 8px 0;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e1e1e1;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.form-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+
+input {
+  padding: 8px 10px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: 2px solid #bcd6ff;
+  border-color: #7fa8ff;
+}
+
+.input--error {
+  border-color: #d33;
+  background: #ffecec;
+}
+
+.error-text {
+  color: #b32020;
+  font-size: 13px;
+}
+
+button {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1px solid #1a73e8;
+  background: #1a73e8;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #135ab6;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th,
+td {
+  border: 1px solid #dcdcdc;
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+}
+
+tr:nth-child(odd) {
+  background: #fafafa;
+}
+
+.table__actions button {
+  background: #d9534f;
+  border-color: #d9534f;
+}
+
+.table__actions button:hover {
+  background: #b63d39;
+}
+
+.slider {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #e1e1e1;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.slider__viewport {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.slide {
+  min-width: 100%;
+  padding: 40px 24px;
+  display: grid;
+  gap: 12px;
+  justify-items: center;
+  background: linear-gradient(135deg, #f4f7ff, #fff);
+}
+
+.slider__controls {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.slider__button {
+  pointer-events: auto;
+  margin: 0 8px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #1f1f1f;
+  background: rgba(255, 255, 255, 0.9);
+  color: #1f1f1f;
+}
+
